@@ -1,0 +1,189 @@
+<html>
+<head>
+<title>TestNG:  Cart steps</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Cart steps</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/1</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 05 22:04:27 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>53 seconds (53358 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>cart_steps </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.flipkart.tests.FlipkartGuestCartFlowTest.test08TotalAmountMatchesListing()'><b>test08TotalAmountMatchesListing</b><br>Test class: com.flipkart.tests.FlipkartGuestCartFlowTest<br>Test method: Cart total matches listing price (minus fees)<br/>
+<a href="#Output-1238616099" onClick='toggleBox("Output-1238616099", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1238616099" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1238616099">
+[precondition] In cart: Nokia 105 Classic Single Sim Keypad Phone, Without Charger | list price Rs.1059<br/>
+Listing price Rs.1059 | Cart Total Rs.1069 (fees Rs.10)<br/>
+</div>
+</td>
+<td></td>
+<td>33</td>
+<td>com.flipkart.tests.FlipkartGuestCartFlowTest@470f1802</td></tr>
+<tr>
+<td title='com.flipkart.tests.FlipkartGuestCartFlowTest.test12EmptyCartMessage()'><b>test12EmptyCartMessage</b><br>Test class: com.flipkart.tests.FlipkartGuestCartFlowTest<br>Test method: Empty cart message<br/>
+<a href="#Output-1495608502" onClick='toggleBox("Output-1495608502", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1495608502" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1495608502">
+Empty cart: 'Missing Cart items?
+Login
+Continue Shopping'<br/>
+NOTE: sub-text 'Login to see the items you added previously' not shown in current UI<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>com.flipkart.tests.FlipkartGuestCartFlowTest@470f1802</td></tr>
+<tr>
+<td title='com.flipkart.tests.FlipkartGuestCartFlowTest.test09IncreaseQuantityAndVerifyToast()'><b>test09IncreaseQuantityAndVerifyToast</b><br>Test class: com.flipkart.tests.FlipkartGuestCartFlowTest<br>Test method: Increase quantity and verify toast<br/>
+<a href="#Output-1955990522" onClick='toggleBox("Output-1955990522", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1955990522" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1955990522">
+Toast: You've changed 'Nokia 105 Classic Single Sim Keypad Phone, Without Charger' QUANTITY to '2'<br/>
+</div>
+</td>
+<td></td>
+<td>3</td>
+<td>com.flipkart.tests.FlipkartGuestCartFlowTest@470f1802</td></tr>
+<tr>
+<td title='com.flipkart.tests.FlipkartGuestCartFlowTest.test11ConfirmRemoveAndVerifyMessage()'><b>test11ConfirmRemoveAndVerifyMessage</b><br>Test class: com.flipkart.tests.FlipkartGuestCartFlowTest<br>Test method: Confirm remove and verify the removal message<br/>
+<a href="#Output-1839168128" onClick='toggleBox("Output-1839168128", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1839168128" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1839168128">
+Removal message: 'Item removed from cart'<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>com.flipkart.tests.FlipkartGuestCartFlowTest@470f1802</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.flipkart.tests.FlipkartGuestCartFlowTest.test10ClickRemoveAndVerifyDialog()'><b>test10ClickRemoveAndVerifyDialog</b><br>Test class: com.flipkart.tests.FlipkartGuestCartFlowTest<br>Test method: Click Remove and verify the confirmation dialog<br/>
+<a href="#Output-1556867940" onClick='toggleBox("Output-1556867940", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1556867940" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1556867940">
+After clicking Remove: toast 'Item removed from cart'  (screenshot: reports\screenshots\step13_after_clicking_remove.png)<br/>
+</div>
+</td>
+<td><div><pre>org.testng.SkipException: Guest cart removes the item immediately - Flipkart shows the Cancel/Remove confirmation only for logged-in carts
+	at com.flipkart.tests.FlipkartGuestCartFlowTest.test10ClickRemoveAndVerifyDialog(FlipkartGuestCartFlowTest.java:165)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1556867940", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1556867940'><pre>org.testng.SkipException: Guest cart removes the item immediately - Flipkart shows the Cancel/Remove confirmation only for logged-in carts
+	at com.flipkart.tests.FlipkartGuestCartFlowTest.test10ClickRemoveAndVerifyDialog(FlipkartGuestCartFlowTest.java:165)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>12</td>
+<td>com.flipkart.tests.FlipkartGuestCartFlowTest@470f1802</td></tr>
+</table><p>
+</body>
+</html>

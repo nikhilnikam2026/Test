@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Flipkart Guest Cart Flow]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="End-to-end flow(failed)" verbose="0">
+    <classes>
+      <class name="com.flipkart.tests.FlipkartGuestCartFlowTest">
+        <methods>
+          <include name="quitBrowser"/>
+          <include name="startBrowser"/>
+          <include name="test10ClickRemoveAndVerifyDialog"/>
+        </methods>
+      </class> <!-- com.flipkart.tests.FlipkartGuestCartFlowTest -->
+    </classes>
+  </test> <!-- End-to-end flow(failed) -->
+</suite> <!-- Failed suite [Flipkart Guest Cart Flow] -->

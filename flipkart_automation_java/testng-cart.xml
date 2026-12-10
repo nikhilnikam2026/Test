@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Assignment steps 10-15 only. ensureCartReady() builds the cart first. -->
+<suite name="Flipkart Cart Steps" verbose="1">
+    <test name="Cart steps" preserve-order="true">
+        <groups>
+            <run>
+                <include name="cart_steps"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        </classes>
+    </test>
+</suite>

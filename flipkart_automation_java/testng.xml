@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Full ordered flow, steps 1-15 (one browser for the whole suite). -->
+<suite name="Flipkart Guest Cart Flow" verbose="1">
+    <test name="End-to-end flow" preserve-order="true">
+        <classes>
+            <class name="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="0" skipped="1">
+  <reporter-output>
+    <line>
+      <![CDATA[Result message: Showing 1 – 24 of 8,247 results for "mobile"]]>
+    </line>
+    <line>
+      <![CDATA[Compare #10: Nokia 105 Classic Single Sim Keypad Phone, Without Charger (MOBGWZUWQHMSH52H)]]>
+    </line>
+    <line>
+      <![CDATA[Compare #11: Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB) (MOBHQDMKZEFNNVW2)]]>
+    </line>
+    <line>
+      <![CDATA[Compare tray product ids: [MOBGWZUWQHMSH52H, MOBHQDMKZEFNNVW2]]]>
+    </line>
+    <line>
+      <![CDATA[10th product: Nokia 105 Classic Single Sim Keypad Phone, Without Charger | list price Rs.1059]]>
+    </line>
+    <line>
+      <![CDATA[Button after click: 'Go to cart']]>
+    </line>
+    <line>
+      <![CDATA[Listing price Rs.1059 | Cart Total Rs.1069 (fees Rs.10)]]>
+    </line>
+    <line>
+      <![CDATA[Toast: You've changed 'Nokia 105 Classic Single Sim Keypad Phone, Without Charger' QUANTITY to '2']]>
+    </line>
+    <line>
+      <![CDATA[After clicking Remove: toast 'Item removed from cart'  (screenshot: reports\screenshots\step13_after_clicking_remove.png)]]>
+    </line>
+    <line>
+      <![CDATA[Removal message: 'Item removed from cart']]>
+    </line>
+    <line>
+      <![CDATA[Empty cart: 'Missing Cart items?
+Login
+Continue Shopping']]>
+    </line>
+    <line>
+      <![CDATA[NOTE: sub-text 'Login to see the items you added previously' not shown in current UI]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-05T22:30:05 IST" name="Flipkart Guest Cart Flow" finished-at="2026-12-05T22:31:24 IST" duration-ms="78849">
+    <groups>
+      <group name="cart_steps">
+        <method signature="FlipkartGuestCartFlowTest.test08TotalAmountMatchesListing()[pri:8, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" name="test08TotalAmountMatchesListing" class="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        <method signature="FlipkartGuestCartFlowTest.test09IncreaseQuantityAndVerifyToast()[pri:9, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" name="test09IncreaseQuantityAndVerifyToast" class="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        <method signature="FlipkartGuestCartFlowTest.test10ClickRemoveAndVerifyDialog()[pri:10, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" name="test10ClickRemoveAndVerifyDialog" class="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        <method signature="FlipkartGuestCartFlowTest.test11ConfirmRemoveAndVerifyMessage()[pri:11, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" name="test11ConfirmRemoveAndVerifyMessage" class="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+        <method signature="FlipkartGuestCartFlowTest.test12EmptyCartMessage()[pri:12, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" name="test12EmptyCartMessage" class="com.flipkart.tests.FlipkartGuestCartFlowTest"/>
+      </group> <!-- cart_steps -->
+    </groups>
+    <test started-at="2026-12-05T22:30:05 IST" name="End-to-end flow" finished-at="2026-12-05T22:31:24 IST" duration-ms="78849">
+      <class name="com.flipkart.tests.FlipkartGuestCartFlowTest">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:05 IST" name="startBrowser" finished-at="2026-12-05T22:30:07 IST" duration-ms="2328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="test01OpenFlipkart()[pri:1, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:08 IST" name="test01OpenFlipkart" description="Open Flipkart" finished-at="2026-12-05T22:30:20 IST" duration-ms="12520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test01OpenFlipkart -->
+        <test-method signature="test02CloseLoginPopup()[pri:2, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:20 IST" name="test02CloseLoginPopup" description="Close the login pop-up" finished-at="2026-12-05T22:30:26 IST" duration-ms="5498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test02CloseLoginPopup -->
+        <test-method signature="test03SearchMobileAndVerifyCount()[pri:3, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:26 IST" name="test03SearchMobileAndVerifyCount" description="Search &#039;mobile&#039; and verify the result count message" finished-at="2026-12-05T22:30:31 IST" duration-ms="5735" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Result message: Showing 1 – 24 of 8,247 results for "mobile"]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test03SearchMobileAndVerifyCount -->
+        <test-method signature="test04Compare10thAnd11th()[pri:4, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:31 IST" name="test04Compare10thAnd11th" description="Add the 10th and 11th products to compare" finished-at="2026-12-05T22:30:36 IST" duration-ms="5035" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Compare #10: Nokia 105 Classic Single Sim Keypad Phone, Without Charger (MOBGWZUWQHMSH52H)]]>
+            </line>
+            <line>
+              <![CDATA[Compare #11: Samsung Galaxy S25 5G Snapdragon (Mint, 128 GB) (MOBHQDMKZEFNNVW2)]]>
+            </line>
+            <line>
+              <![CDATA[Compare tray product ids: [MOBGWZUWQHMSH52H, MOBHQDMKZEFNNVW2]]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test04Compare10thAnd11th -->
+        <test-method signature="test05Open10thProduct()[pri:5, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:36 IST" name="test05Open10thProduct" description="Open the 10th product" finished-at="2026-12-05T22:30:44 IST" duration-ms="7758" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[10th product: Nokia 105 Classic Single Sim Keypad Phone, Without Charger | list price Rs.1059]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test05Open10thProduct -->
+        <test-method signature="test06AddToCartButtonChanges()[pri:6, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:44 IST" name="test06AddToCartButtonChanges" description="Add to cart - button changes to &#039;Go to cart&#039;" finished-at="2026-12-05T22:30:51 IST" duration-ms="6593" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Button after click: 'Go to cart']]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test06AddToCartButtonChanges -->
+        <test-method signature="test07ItemAddedToCart()[pri:7, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:30:51 IST" name="test07ItemAddedToCart" description="Go to cart - item is in the cart" finished-at="2026-12-05T22:31:01 IST" duration-ms="10736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test07ItemAddedToCart -->
+        <test-method signature="test08TotalAmountMatchesListing()[pri:8, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:01 IST" name="test08TotalAmountMatchesListing" description="Cart total matches listing price (minus fees)" finished-at="2026-12-05T22:31:02 IST" duration-ms="192" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Listing price Rs.1059 | Cart Total Rs.1069 (fees Rs.10)]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test08TotalAmountMatchesListing -->
+        <test-method signature="test09IncreaseQuantityAndVerifyToast()[pri:9, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:02 IST" name="test09IncreaseQuantityAndVerifyToast" description="Increase quantity and verify toast" finished-at="2026-12-05T22:31:10 IST" duration-ms="8855" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Toast: You've changed 'Nokia 105 Classic Single Sim Keypad Phone, Without Charger' QUANTITY to '2']]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test09IncreaseQuantityAndVerifyToast -->
+        <test-method signature="test10ClickRemoveAndVerifyDialog()[pri:10, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:10 IST" name="test10ClickRemoveAndVerifyDialog" description="Click Remove and verify the confirmation dialog" finished-at="2026-12-05T22:31:22 IST" duration-ms="11727" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Guest cart removes the item immediately - Flipkart shows the Cancel/Remove confirmation only for logged-in carts]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Guest cart removes the item immediately - Flipkart shows the Cancel/Remove confirmation only for logged-in carts
+at com.flipkart.tests.FlipkartGuestCartFlowTest.test10ClickRemoveAndVerifyDialog(FlipkartGuestCartFlowTest.java:165)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+            <line>
+              <![CDATA[After clicking Remove: toast 'Item removed from cart'  (screenshot: reports\screenshots\step13_after_clicking_remove.png)]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test10ClickRemoveAndVerifyDialog -->
+        <test-method signature="test11ConfirmRemoveAndVerifyMessage()[pri:11, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:22 IST" name="test11ConfirmRemoveAndVerifyMessage" description="Confirm remove and verify the removal message" finished-at="2026-12-05T22:31:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Removal message: 'Item removed from cart']]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test11ConfirmRemoveAndVerifyMessage -->
+        <test-method signature="test12EmptyCartMessage()[pri:12, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:22 IST" name="test12EmptyCartMessage" description="Empty cart message" finished-at="2026-12-05T22:31:23 IST" duration-ms="1252" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Empty cart: 'Missing Cart items?
+Login
+Continue Shopping']]>
+            </line>
+            <line>
+              <![CDATA[NOTE: sub-text 'Login to see the items you added previously' not shown in current UI]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test12EmptyCartMessage -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:com.flipkart.tests.FlipkartGuestCartFlowTest@3d680b5a]" started-at="2026-12-05T22:31:23 IST" name="quitBrowser" finished-at="2026-12-05T22:31:24 IST" duration-ms="518" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- com.flipkart.tests.FlipkartGuestCartFlowTest -->
+    </test> <!-- End-to-end flow -->
+  </suite> <!-- Flipkart Guest Cart Flow -->
+</testng-results>
